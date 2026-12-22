@@ -19121,6 +19121,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/unnhal-acc-common.so",
             ],
             shared_libs: [
+                "libshim_graphicbuffer",
                 "libbase",
                 "libhardware",
                 "libhidlbase",
@@ -21543,6 +21544,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/android.hardware.neuralnetworks@1.2-service-qti",
             ],
             shared_libs: [
+                "libshim_graphicbuffer",
                 "libbase",
                 "libhardware",
                 "libhidlbase",
