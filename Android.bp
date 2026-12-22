@@ -14640,6 +14640,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vendor.semc.hardware.light@1.0",
     owner: "sony",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -14649,7 +14650,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/vendor.semc.hardware.light@1.0.so",
             ],
             shared_libs: [
-                "android.hardware.light@2.0",
                 "libhidlbase",
                 "libhidltransport",
                 "libhwbinder",
@@ -14667,7 +14667,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.semc.hardware.light@1.0.so",
             ],
             shared_libs: [
-                "android.hardware.light@2.0",
                 "libhidlbase",
                 "libhidltransport",
                 "libhwbinder",
